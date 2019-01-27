@@ -1,0 +1,3 @@
+Welcome to the cs5610 wiki!
+
+This is a MEAN stack project that will allow users to create and modify their own website. Routes to different pages will soon be added... 
